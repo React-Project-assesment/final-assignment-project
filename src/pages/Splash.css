@@ -1,0 +1,24 @@
+.splash {
+  height: 100vh;
+  background: #1976a5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.logo-box {
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.logo-box img {
+  width: 220px;
+}
+
+h1 {
+  font-weight: bold;
+}
